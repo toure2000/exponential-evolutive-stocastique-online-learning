@@ -1,0 +1,16 @@
+{
+  
+  "dependencies":{
+        "import_ipynb": "import-ipynb",
+        "torch": "torch",
+        "numpy": "numpy",
+        "pandas": "pandas",
+        "matplotlib": "matplotlib",
+        "sklearn": "scikit-learn"
+    },
+  "datasets": {
+    "dataset_standar": {
+      "path_to_file": "/datasets/dataset_standar"
+    } 
+  }
+}

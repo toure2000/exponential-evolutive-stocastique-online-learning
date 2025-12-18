@@ -1,0 +1,48 @@
+{
+  "experience_name":"ETTH1_EXPERIENCES",
+  "path_to_file": "/datasets/dataset_standar",
+  "file_name": "ETTh1",
+  "extension": ".csv",
+  "LSTM":{
+    "seq_len": 10,
+    "pred_steps": 1,
+    "norme": true,
+    "unique_steps":true,
+    "len_pretrain": 1000,
+    "taille_du_dernier_test": 100,
+    "taille_online_train": 1000,
+    "features": ["OT"],
+    "complet_learning_rate":0.001,
+    "complet_epochs":500,
+    "complet_patience":100,
+    "initial_learning_rate":0.001,
+    "initial_epochs":500,
+    "initial_patience":25,
+
+    "list_lr":[0.1,0.2,0.3,0.4,0.5],
+    "slr_T":{"lr":0.2,"window_size":500,"a":0.9},
+    "sgd_T":{"lr":0.1},
+    "tr_T":{"lr":0.2,"window_size":500,"alpha":-0.9,"sum_0":0}
+  },
+  "FNN":{
+    "seq_len": 10,
+    "pred_steps": 1,
+    "norme": true,
+    "unique_steps":true,
+    "len_pretrain": 1000,
+    "taille_du_dernier_test": 100,
+    "taille_online_train": 1000,
+    "features": ["OT"],
+    "complet_learning_rate":0.001,
+    "complet_epochs":500,
+    "complet_patience":100,
+    "initial_learning_rate":0.001,
+    "initial_epochs":500,
+    "initial_patience":25,
+
+    "list_lr":[0.1,0.2,0.3,0.4,0.5],
+    "slr_T":{"lr":0.2,"window_size":500,"a":0.9},
+    "sgd_T":{"lr":0.1},
+    "tr_T":{"lr":0.2,"window_size":500,"alpha":-0.9,"sum_0":0}
+  }
+}
